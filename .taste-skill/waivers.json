@@ -1,0 +1,7 @@
+[
+  {
+    "check": "effect-kind",
+    "target": "(the page)",
+    "reason": "GSAP is a hero-entrance fallback only. ScrollTrigger is not registered. The string lives inside gsap-core. The only scroll motion is the dealt moments pinned-chapters and word-highlight."
+  }
+]

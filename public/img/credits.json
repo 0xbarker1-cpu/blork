@@ -1,0 +1,95 @@
+{
+ "note": "Credits for the photographs in this folder: photos.mjs credits prints the footer block for the ones the pages use.",
+ "photos": [
+  {
+   "file": "photo-f199587576.webp",
+   "files": [
+    "photo-f199587576-500.webp",
+    "photo-f199587576-960.webp",
+    "photo-f199587576-1280.webp",
+    "photo-f199587576.webp",
+    "photo-f199587576-780x975.webp"
+   ],
+   "id": "f199587576",
+   "alt": "An oil tanker, Cochin Oil Terminal",
+   "by": "Rangan Datta Wiki",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:An_oil_tanker,_Cochin_Oil_Terminal.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f140892012.webp",
+   "files": [
+    "photo-f140892012-500.webp",
+    "photo-f140892012-960.webp",
+    "photo-f140892012.webp"
+   ],
+   "id": "f140892012",
+   "alt": "Hamble Oil Terminal, Hampshire, England",
+   "by": "ITookSomePhotos",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Hamble_Oil_Terminal,_Hampshire,_England.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f97461832-960.webp",
+   "files": [
+    "photo-f97461832-500.webp",
+    "photo-f97461832-960.webp"
+   ],
+   "id": "f97461832",
+   "alt": "Intermodal (48250806881)",
+   "by": "Sam LaRussa",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Intermodal_(48250806881).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f26302740-960.webp",
+   "files": [
+    "photo-f26302740-500.webp",
+    "photo-f26302740-960.webp"
+   ],
+   "id": "f26302740",
+   "alt": "Gasoline Storage Tanks (2893295018)",
+   "by": "Rennett Stowe from USA",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gasoline_Storage_Tanks_(2893295018).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f4381831.webp",
+   "files": [
+    "photo-f4381831-500.webp",
+    "photo-f4381831-960.webp",
+    "photo-f4381831.webp"
+   ],
+   "id": "f4381831",
+   "alt": "Seattle - Sodo rail yard 01",
+   "by": "Joe Mabel",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Seattle_-_Sodo_rail_yard_01.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f183063470.webp",
+   "files": [
+    "photo-f183063470-500.webp",
+    "photo-f183063470-960.webp",
+    "photo-f183063470.webp"
+   ],
+   "id": "f183063470",
+   "alt": "Oil Tanker in North Sea 3928",
+   "by": "ImagePerson",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Oil_Tanker_in_North_Sea_3928.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ]
+}
