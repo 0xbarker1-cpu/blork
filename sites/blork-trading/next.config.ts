@@ -1,6 +1,6 @@
 import type { NextConfig } from "next";
 
-const basePath = "/blork";
+const basePath = "/blork/blork-trading";
 
 const nextConfig: NextConfig = {
   output: "export",

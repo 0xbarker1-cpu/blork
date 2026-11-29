@@ -25,10 +25,32 @@ jobs:
         with:
           node-version: 22
           cache: npm
-      - name: Install
-        run: npm ci
-      - name: Build
-        run: npm run build
+          cache-dependency-path: sites/*/package-lock.json
+      - name: Build sites and index
+        run: |
+          set -euo pipefail
+          rm -rf dist
+          mkdir -p dist
+          found=0
+          for site in sites/*; do
+            [ -f "$site/package.json" ] || continue
+            found=1
+            slug="$(basename "$site")"
+            if ! grep -q "\"/blork/${slug}\"" "$site/next.config.ts"; then
+              echo "sites/${slug}/next.config.ts must set basePath and assetPrefix to /blork/${slug}"
+              exit 1
+            fi
+            echo "Building ${slug}"
+            npm ci --prefix "$site"
+            npm run build --prefix "$site"
+            mkdir -p "dist/${slug}"
+            cp -a "$site/out/." "dist/${slug}/"
+          done
+          if [ "$found" -eq 0 ]; then
+            echo "No sites found under sites/*"
+            exit 1
+          fi
+          node index/build.mjs
       - name: Setup Pages
         uses: actions/configure-pages@v5
         with:
@@ -36,7 +58,7 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: out
+          path: dist
 
   deploy:
     needs: build

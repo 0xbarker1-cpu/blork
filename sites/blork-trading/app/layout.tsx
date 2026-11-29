@@ -1,10 +1,10 @@
 import type { Metadata, Viewport } from "next";
 import { GsapLayer } from "@/components/gsap-layer";
 import { SiteFooter, SiteHeader } from "@/components/chrome";
-import { withBase } from "@/lib/with-base";
+import { basePath, withBase } from "@/lib/with-base";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://0xbarker1-cpu.github.io/blork"),
+  metadataBase: new URL(`https://0xbarker1-cpu.github.io${basePath}`),
   title: "Blork: physical supply of oil, gas and chassis",
   description:
     "Blork supplies crude oil, natural gas, refined products and chassis from Wilmington. In 2025 the desk supplied 14.8 million barrels.",
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     images: ["/img/photo-f199587576.webp"],
   },
   twitter: { card: "summary_large_image" },
-  icons: { icon: [{ url: "/blork/icon.svg", type: "image/svg+xml" }] },
+  icons: { icon: [{ url: withBase("/icon.svg"), type: "image/svg+xml" }] },
 };
 
 export const viewport: Viewport = {
