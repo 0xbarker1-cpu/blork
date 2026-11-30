@@ -1,12 +1,52 @@
 {
   "version": 2,
   "skills": {
-    "design-taste-frontend": {
-      "source": "Leonxlnx/taste-skill",
-      "commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+    "frontend-design": {
+      "source": "anthropics/skills",
       "sourceType": "github",
-      "skillPath": "skills/taste-skill/SKILL.md",
-      "computedHash": "b10eab0a9684cd09cf34c31ef04a3bf530a5f4404422f9c520d42372d670c7fc"
+      "skillPath": ".agents/skills/frontend-design/SKILL.md",
+      "note": "Visual director for new Blork UI. Brief wins, then DESIGN.md, then this skill."
+    },
+    "gsap-core": {
+      "source": "greensock/gsap-skills",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/gsap-core/SKILL.md"
+    },
+    "gsap-timeline": {
+      "source": "greensock/gsap-skills",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/gsap-timeline/SKILL.md"
+    },
+    "gsap-scrolltrigger": {
+      "source": "greensock/gsap-skills",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/gsap-scrolltrigger/SKILL.md"
+    },
+    "gsap-utils": {
+      "source": "greensock/gsap-skills",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/gsap-utils/SKILL.md"
+    },
+    "gsap-plugins": {
+      "source": "greensock/gsap-skills",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/gsap-plugins/SKILL.md"
+    },
+    "gsap-react": {
+      "source": "greensock/gsap-skills",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/gsap-react/SKILL.md"
+    },
+    "gsap-frameworks": {
+      "source": "greensock/gsap-skills",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/gsap-frameworks/SKILL.md"
+    },
+    "gsap-performance": {
+      "source": "greensock/gsap-skills",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/gsap-performance/SKILL.md"
     }
-  }
+  },
+  "disabled": ["design-taste-frontend"]
 }
